@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xin chào & Tạm biệt</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f4f6f8;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+            color: white;
+        }
+
+        .hello {
+            background-color: #4CAF50;
+        }
+
+        .hello:hover {
+            background-color: #45a049;
+        }
+
+        .bye {
+            background-color: #f44336;
+        }
+
+        .bye:hover {
+            background-color: #e53935;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="color: blue;">Assignment</h2>
+
+    <button class="hello" onclick="sayHello()">Xin chào</button>
+    <button class="bye" onclick="sayBye()">Tạm biệt</button>
+
+    <script>
+        function sayHello() {
+            alert("Xin chào");
+        }
+
+        function sayBye() {
+            alert("Tạm biệt");
+        }
+    </script>
+
+</body>
+</html>
